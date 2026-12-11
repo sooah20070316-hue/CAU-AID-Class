@@ -65,4 +65,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-Developed by [SOOAH LEE] / (https://github.com/sooah20070316-hue)
+Developed by [SOOAH LEE](https://github.com/sooah20070316-hue).
